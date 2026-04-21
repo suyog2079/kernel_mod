@@ -1,0 +1,1 @@
+savedcmd_/home/blank/stuff/kernel_mod/null_tracked.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/blank/stuff/kernel_mod/null_tracked.ko /home/blank/stuff/kernel_mod/null_tracked.o /home/blank/stuff/kernel_mod/null_tracked.mod.o

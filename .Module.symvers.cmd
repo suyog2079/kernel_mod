@@ -1,0 +1,1 @@
+savedcmd_/home/blank/stuff/kernel_mod/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/blank/stuff/kernel_mod/Module.symvers -T /home/blank/stuff/kernel_mod/modules.order -i Module.symvers -e 
